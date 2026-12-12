@@ -32,8 +32,7 @@ export default function Inventory() {
     setForm({ ...form, qty: 1, notes: '' })
     load()
   }
-
-  return (
+    return (
     <div>
       <h1>Inventory</h1>
       <form className="card form-row" onSubmit={submit}>
