@@ -292,4 +292,9 @@ button:not(.active):not(.chip) { background: #a8645a; }/* Manager sidebar: reada
 .sidebar { background: rgba(74, 92, 66, 0.95) !important; }
 .sidebar h3, .sidebar small, .sidebar a { color: #fff !important; }
 .sidebar a.active, .sidebar a:hover { background: rgba(255, 255, 255, 0.2); }
-.sidebar button { color: #fff; border-color: #fff; }
+.sidebar button { color: #fff; border-color: #fff; }/* White panel behind manager content */
+.content {
+  background: rgba(251, 250, 246, 0.92);
+  margin: 20px;
+  border-radius: 14px;
+}
