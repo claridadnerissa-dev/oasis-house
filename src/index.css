@@ -288,4 +288,8 @@ nav a, header a, .logo, .brand, nav strong, header strong {
   opacity: .85;
 }
 
-button:not(.active):not(.chip) { background: #a8645a; }
+button:not(.active):not(.chip) { background: #a8645a; }/* Manager sidebar: readable text */
+.sidebar { background: rgba(74, 92, 66, 0.95) !important; }
+.sidebar h3, .sidebar small, .sidebar a { color: #fff !important; }
+.sidebar a.active, .sidebar a:hover { background: rgba(255, 255, 255, 0.2); }
+.sidebar button { color: #fff; border-color: #fff; }
