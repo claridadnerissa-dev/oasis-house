@@ -3,7 +3,7 @@ import { supabase } from '../../lib/supabaseClient'
 import { peso, fmtDate, variantLabel } from '../../lib/format'
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-const COLORS = ['#5f7355', '#bb9d78', '#e3bdbd', '#a9655c']
+const COLORS = ['#a8645a', '#bb9d78', '#e3bdbd', '#a9655c']
 
 const short = (n) =>
   n >= 1000000 ? (n / 1000000).toFixed(1) + 'M' : n >= 1000 ? Math.round(n / 1000) + 'k' : String(Math.round(n))
