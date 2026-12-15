@@ -339,3 +339,46 @@ button:not(.active):not(.chip) { background: #a8645a; }/* Manager sidebar: reada
   .dash-grid { grid-template-columns: 1fr; }
   .span-2, .span-3 { grid-column: span 1; }
 }
+/* ===== BLOSSOM FIXES v3: manager buttons + sidebar ===== */
+
+/* Hide / Edit / Delete buttons in manager tables */
+.btn.ghost,
+button.btn.ghost,
+.btn.ghost.small {
+  background: #fff !important;
+  color: #8c4f46 !important;
+  border: 1.5px solid #a8645a !important;
+}
+.btn.ghost:hover {
+  background: #f6e3df !important;
+  color: #6f3b35 !important;
+}
+.btn.danger,
+button.btn.danger {
+  background: #b5453c !important;
+  color: #fff !important;
+}
+
+/* Manager sidebar: Blossom rose instead of green */
+.sidebar {
+  background: linear-gradient(180deg, #8c4f46 0%, #6f3b35 100%) !important;
+  color: #fff !important;
+}
+.sidebar a {
+  color: #fff !important;
+}
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.16) !important;
+}
+.sidebar a.active {
+  background: rgba(255, 255, 255, 0.26) !important;
+  font-weight: 600;
+}
+.sidebar button {
+  background: transparent !important;
+  color: #fff !important;
+  border: 1.5px solid #fff !important;
+}
+.sidebar button:hover {
+  background: rgba(255, 255, 255, 0.18) !important;
+}
