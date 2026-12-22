@@ -381,4 +381,24 @@ button.btn.danger {
 }
 .sidebar button:hover {
   background: rgba(255, 255, 255, 0.18) !important;
+}/* ===== DASHBOARD v2 (Blossom) - paste at the very bottom of src/index.css ===== */
+.dx-head { align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.dx-head-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.dx-eyebrow { margin: 0 0 6px; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #a8645a; font-weight: 600; }
+.dx-periods { display: flex; gap: 6px; flex-wrap: wrap; }
+.dx-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0; }
+.dx-alert {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 10px 14px; margin: 0 0 16px; border-radius: 12px;
+  background: #fbeeea; border: 1px solid #e9c9c2; color: #6f3b35; font-size: 14px;
 }
+.dx-link {
+  border: none !important; background: transparent !important; color: #8c4f46 !important;
+  text-decoration: underline; cursor: pointer; padding: 0 4px !important; font: inherit; font-weight: 600;
+}
+.kpi-note.up { color: #4f7d4a; }
+.kpi-note.down { color: #b5453c; }
+.dx-chart { width: 100%; height: auto; display: block; margin-top: 8px; }
+.dx-tick { font-size: 11px; fill: #8a7570; }
+.dx-tip-a { font-size: 11px; fill: #e8d6d1; }
+.dx-tip-b { font-size: 12.5px; fill: #fff; font-weight: 600; }
